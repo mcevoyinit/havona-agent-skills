@@ -1,0 +1,18 @@
+# Project Context
+# REPLACE: Add your project's context here
+
+Tech stack: [REPLACE: e.g., Next.js 14, TypeScript, Tailwind, Prisma]
+Test command: [REPLACE: e.g., npm run test]
+Typecheck command: [REPLACE: e.g., npm run typecheck]
+Lint command: [REPLACE: e.g., npm run lint]
+
+Key directories:
+- Components: [REPLACE: e.g., app/components/]
+- Pages: [REPLACE: e.g., app/]
+- API: [REPLACE: e.g., app/api/]
+
+Important conventions:
+- [REPLACE: e.g., Use server actions for mutations]
+- [REPLACE: e.g., All components use Tailwind, no CSS modules]
+
+# Learnings (appended by Ralph after each story)

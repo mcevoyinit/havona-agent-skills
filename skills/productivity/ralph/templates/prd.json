@@ -1,0 +1,21 @@
+{
+  "branchName": "feature/REPLACE-WITH-FEATURE-NAME",
+  "userStories": [
+    {
+      "id": 1,
+      "title": "REPLACE: First small task",
+      "description": "REPLACE: Detailed description of what to implement",
+      "acceptanceCriteria": "REPLACE: Specific criteria - tests pass, component renders, etc.",
+      "priority": 1,
+      "passes": false
+    },
+    {
+      "id": 2,
+      "title": "REPLACE: Second small task",
+      "description": "REPLACE: Detailed description",
+      "acceptanceCriteria": "REPLACE: Specific criteria",
+      "priority": 2,
+      "passes": false
+    }
+  ]
+}
