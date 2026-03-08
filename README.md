@@ -1,24 +1,8 @@
-# Havona Agent Skills
+# Agentic Skills
 
 A curated collection of 30 Claude Code skills for software engineering, multi-AI deliberation, architecture mapping, and strategic analysis.
 
 Built from real-world usage across production systems.
-
-## Quick Install
-
-```bash
-# Clone the repo
-git clone https://github.com/mcevoyinit/havona-agent-skills.git
-
-# Symlink individual skills into your Claude Code skills directory
-ln -s $(pwd)/havona-agent-skills/skills/coding-modes/forensic ~/.claude/skills/forensic
-ln -s $(pwd)/havona-agent-skills/skills/multi-ai/council ~/.claude/skills/council
-
-# Or symlink an entire category
-for skill in havona-agent-skills/skills/coding-modes/*/; do
-  ln -s "$(pwd)/$skill" ~/.claude/skills/$(basename "$skill")
-done
-```
 
 ## Categories
 
@@ -92,6 +76,21 @@ done
 |-------|---------|-------------|
 | **css-border-beam-animated** | `/css-border-beam-animated` | Animated border beam / spotlight effects — two techniques with browser support specs. |
 | **svg-topology-framer-motion** | `/svg-topology-framer-motion` | Animated SVG network/topology diagrams using framer-motion for sequential path drawing. |
+
+## Install
+
+```bash
+git clone https://github.com/mcevoyinit/agentic-skills.git
+
+# Symlink individual skills
+ln -s $(pwd)/agentic-skills/skills/coding-modes/forensic ~/.claude/skills/forensic
+ln -s $(pwd)/agentic-skills/skills/multi-ai/council ~/.claude/skills/council
+
+# Or symlink an entire category
+for skill in agentic-skills/skills/coding-modes/*/; do
+  ln -s "$(pwd)/$skill" ~/.claude/skills/$(basename "$skill")
+done
+```
 
 ## Multi-AI Setup
 
